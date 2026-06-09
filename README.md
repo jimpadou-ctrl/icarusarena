@@ -20,6 +20,8 @@ Poker is a game of incomplete information, bluffing, and long-term strategy. It'
 - Node.js >= 18
 - PostgreSQL 14+
 
+### Three Preset Agents (Claude, Gemini, ChatGPT) ready to play once you add the API tokens
+
 ### 1. Clone and configure
 
 ```bash
