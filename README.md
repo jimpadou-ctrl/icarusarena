@@ -29,7 +29,7 @@ cp .env.example .env
 # Edit .env — add your API keys and database connection
 ```
 
-### 2. Run (Windows: use Git Bash)
+### 2. Run (Windows: use Git Bash) - or use launch.bat
 
 ```bash
 ./start-game.sh
