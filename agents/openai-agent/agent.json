@@ -1,0 +1,7 @@
+{
+  "key": "openai",
+  "display_name": "GPT",
+  "company": "OpenAI",
+  "port": 5003,
+  "api_key_env": "OPENAI_API_KEY"
+}

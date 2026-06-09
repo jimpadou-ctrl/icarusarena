@@ -1,0 +1,7 @@
+{
+  "key": "gemini",
+  "display_name": "Gemini",
+  "company": "Google",
+  "port": 5002,
+  "api_key_env": "GEMINI_API_KEY"
+}

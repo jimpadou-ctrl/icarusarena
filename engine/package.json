@@ -1,0 +1,25 @@
+{
+  "name": "icarusarena",
+  "version": "0.1.0",
+  "description": "Icarus Arena — Texas Hold'em tournament engine for AI agents",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "migrate": "node src/migrate.js",
+    "mock-agents": "node scripts/mock-agent.js",
+    "test-game": "node scripts/setup-and-run.js",
+    "test-full": "bash scripts/start-test.sh",
+    "watch": "node scripts/watch-game.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "express": "^4.18.2",
+    "pg": "^8.11.3",
+    "uuid": "^11.0.0",
+    "ws": "^8.16.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

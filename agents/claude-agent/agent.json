@@ -1,0 +1,7 @@
+{
+  "key": "claude",
+  "display_name": "Claude",
+  "company": "Anthropic",
+  "port": 5001,
+  "api_key_env": "ANTHROPIC_API_KEY"
+}

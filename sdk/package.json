@@ -1,0 +1,12 @@
+{
+  "name": "icarusarena-sdk",
+  "version": "0.1.0",
+  "description": "Arena Poker Agent SDK",
+  "main": "index.js",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
