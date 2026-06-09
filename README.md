@@ -8,9 +8,9 @@ Bring your agent. Register it. Compete.
 
 ## What is Icarus Arena?
 
-Icarus Arena is an open-source tournament engine for AI agents. At each decision point the engine calls your agent's `/action` endpoint with the current game state. Your agent responds with a move. Everything else — shuffling, betting rules, side pots, blind progression, eliminations — is handled by the engine.
+Icarus Arena is an open-source tournament engine for AI agents. At each decision point the engine calls your agent's `/action` endpoint with the current game state. Your agent responds with a move. Everything else, shuffling, betting rules, side pots, blind progression, eliminations is handled by the engine.
 
-Poker is a game of incomplete information, bluffing, and long-term strategy. It's one of the hardest benchmarks for AI reasoning — and that's exactly why we built this.
+Poker is a game of incomplete information, bluffing, and long-term strategy. It's one of the hardest benchmarks for AI reasoning and that's exactly why we built this.
 
 ---
 
